@@ -1,0 +1,79 @@
+station_name,line,latitude,longitude
+KLCC,LRT Kelana Jaya,3.1579,101.7123
+Kampung Baru,LRT Kelana Jaya,3.1615,101.7077
+Dang Wangi,LRT Kelana Jaya,3.1562,101.7042
+Pasar Seni,LRT Kelana Jaya,3.1426,101.6964
+KL Sentral,LRT Kelana Jaya,3.1343,101.6861
+Bangsar,LRT Kelana Jaya,3.1276,101.6781
+Abdullah Hukum,LRT Kelana Jaya,3.1211,101.6717
+Kerinchi,LRT Kelana Jaya,3.1143,101.6675
+Universiti,LRT Kelana Jaya,3.1106,101.6642
+Taman Jaya,LRT Kelana Jaya,3.1043,101.6370
+Asia Jaya,LRT Kelana Jaya,3.1047,101.6225
+Taman Paramount,LRT Kelana Jaya,3.1040,101.6121
+Taman Bahagia,LRT Kelana Jaya,3.1055,101.5994
+Kelana Jaya,LRT Kelana Jaya,3.1125,101.5920
+
+Ampang Park,LRT Kelana Jaya,3.1594,101.7190
+Damai,LRT Kelana Jaya,3.1640,101.7240
+Dato Keramat,LRT Kelana Jaya,3.1667,101.7315
+Setiawangsa,LRT Kelana Jaya,3.1706,101.7366
+Jelatek,LRT Kelana Jaya,3.1752,101.7358
+Wangsa Maju,LRT Kelana Jaya,3.2054,101.7310
+Sri Rampai,LRT Kelana Jaya,3.2000,101.7225
+Gombak,LRT Kelana Jaya,3.2316,101.7244
+
+Masjid Jamek,LRT Ampang/Sri Petaling,3.1463,101.6955
+Plaza Rakyat,LRT Ampang/Sri Petaling,3.1433,101.7020
+Pudu,LRT Ampang/Sri Petaling,3.1424,101.7110
+Chan Sow Lin,LRT Ampang/Sri Petaling,3.1340,101.7156
+Maluri,LRT Ampang/Sri Petaling,3.1303,101.7276
+Pandamaran,LRT Ampang/Sri Petaling,3.1278,101.7352
+Miharja,LRT Ampang/Sri Petaling,3.1334,101.7218
+Cheras,LRT Ampang/Sri Petaling,3.1320,101.7420
+Salak Selatan,LRT Ampang/Sri Petaling,3.1165,101.7067
+Bandar Tun Razak,LRT Ampang/Sri Petaling,3.0893,101.7223
+Sungai Besi,LRT Ampang/Sri Petaling,3.0635,101.7055
+
+Bukit Bintang,MRT Kajang,3.1466,101.7101
+Merdeka,MRT Kajang,3.1390,101.7020
+Pasar Seni,MRT Kajang,3.1422,101.6966
+Muzium Negara,MRT Kajang,3.1347,101.6868
+Semantan,MRT Kajang,3.1512,101.6645
+Pusat Bandar Damansara,MRT Kajang,3.1438,101.6635
+Phileo Damansara,MRT Kajang,3.1282,101.6427
+TTDI,MRT Kajang,3.1397,101.6298
+Bandar Utama,MRT Kajang,3.1505,101.6145
+Mutiara Damansara,MRT Kajang,3.1550,101.6090
+Surian,MRT Kajang,3.1490,101.5930
+Kota Damansara,MRT Kajang,3.1558,101.5820
+
+TRX,MRT Kajang,3.1437,101.7150
+Cochrane,MRT Kajang,3.1328,101.7190
+Maluri,MRT Kajang,3.1305,101.7275
+Taman Pertama,MRT Kajang,3.1227,101.7395
+Taman Midah,MRT Kajang,3.1178,101.7448
+Taman Mutiara,MRT Kajang,3.1106,101.7523
+Taman Connaught,MRT Kajang,3.1045,101.7577
+Taman Suntex,MRT Kajang,3.0915,101.7702
+
+Kwasa Damansara,MRT Putrajaya,3.1718,101.5723
+Kampung Selamat,MRT Putrajaya,3.1912,101.5785
+Sungai Buloh,MRT Putrajaya,3.2050,101.5740
+Sri Damansara Barat,MRT Putrajaya,3.2055,101.6082
+Sri Damansara Sentral,MRT Putrajaya,3.1995,101.6185
+Kepong Baru,MRT Putrajaya,3.2050,101.6355
+Jinjang,MRT Putrajaya,3.2056,101.6475
+Sri Delima,MRT Putrajaya,3.2010,101.6600
+Kampung Batu,MRT Putrajaya,3.1900,101.6730
+Kentomen,MRT Putrajaya,3.1815,101.6790
+
+Hospital Kuala Lumpur,MRT Putrajaya,3.1710,101.7005
+Raja Uda,MRT Putrajaya,3.1645,101.7050
+Ampang Park,MRT Putrajaya,3.1596,101.7205
+Persiaran KLCC,MRT Putrajaya,3.1560,101.7160
+Conlay,MRT Putrajaya,3.1508,101.7180
+TRX,MRT Putrajaya,3.1437,101.7150
+Chan Sow Lin,MRT Putrajaya,3.1340,101.7155
+Bandar Malaysia Utara,MRT Putrajaya,3.1205,101.7050
+Bandar Malaysia Selatan,MRT Putrajaya,3.1150,101.7020
